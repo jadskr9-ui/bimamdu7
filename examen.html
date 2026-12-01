@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>examen</title>
+    <style>
+        *{
+    box-sizing: border-box;
+        }
+    body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+        }
+    header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 30px;
+        }
+    nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+        }
+    nav a:hover {
+    text-decoration: underline;
+        }
+    .icon {
+            display: inline-flex;
+            background: darkblue;
+            padding: 12px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+    span{
+            color: blue;
+            font: bold;
+            font-size: 30px;
+        }
+        .ccards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+.ccards h2{
+    color: #007bff;
+}
+.card {
+    background: white;
+    width: 200px;
+    height: 290px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.ex{
+    margin-left: 20%;
+}
+    .calculator-section {
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .calc-subtitle {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1rem;
+    }
+
+    .calc-fields {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+    }
+
+    .calc-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .calc-field label {
+      font-size: 0.78rem;
+      font-weight: bold;
+      color: #444;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .calc-field input {
+      width: 110px;
+      padding: 0.45rem 0.7rem;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .btn-calc {
+      background: darkblue;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.4rem;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .calc-hint {
+      font-size: 0.78rem;
+      color: #999;
+      margin-top: 0.5rem;
+    }
+    button{
+        background-color: darkblue;
+        border-radius: 25px;
+        color: white;
+        font-size: 15px; 
+        cursor: pointer;
+    }
+    footer {
+      background: #ffffff;
+      border-top: 1px solid #ddd;
+      padding: 1rem 2rem;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .footer-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      color: #555;
+    }
+    
+    
+
+    </style>
+</head>
+<body>
+    
+    <form method="get" action="">
+    <header>
+    <div class="Head">
+      <div class="icon">📘</div>
+      FlexStore
+    </div>
+    <nav>
+      <a href="#">Shop</a>
+      <a href="#">Calculator</a>
+      <a href="#">Lab</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <div class="ex"><span class="5at">|</span>📦 programming essentials</div>
+      <div class="ccards">
+<div class="card">
+    <h2>📟</h2>
+    <h2 id="item">ESP32 dev board</h2>
+    <p>Dual-core, wifi + BLE,perfect for loT</p>
+    <h2>$18.90</h2>
+    <button onclick="addToCart('ESP32 dev board', 18.90)">🛒 Buy</button>
+    </div>
+    <div class="card">
+    <h2>📘</h2>
+    <h2 id="item">"Eloquent Javascript"</h2>
+    <p>3rd edition, vanilla JS deep dive</p>
+    <h2>$29.90</h2>
+    <button onclick="addToCart('Eloquent JavaScript', 29.90)">🛒 Buy</button>
+    </div>
+    <div class="card">
+    <h2>🔌</h2>
+    <h2 id="item">Breadboard & sensor ki</h2>
+    <p>10 Sensors, LED's, resistors</p>
+    <h2>$39.50</h2>
+    <button onclick="addToCart('Breadboard & sensor kit', 39.50)">🛒 Buy</button>
+    </div>
+    <div class="card">
+    <h2>💾</h2>
+    <h2 id="item">RPi Pico W</h2>
+    <p>Microcontroller, wireless ready</p>
+    <h2>$12.90</h2>
+    <button onclick="addToCart('RPi Pico W', 12.90)">🛒 Buy</button>
+    </div>
+</div>
+    <section class="calculator-section" id="calculator">
+      <div class="section-title">
+        📊 grade calculator (average)
+      </div>
+      <p class="calc-subtitle">midterm & final project — compute average</p>
+
+      <div class="calc-fields">
+
+        <div class="calc-field">
+          <label>📐 MIDTERM</label>
+          <input type="number" id="midterm" value="82" onblur="validateField('midterm')"/>
+        </div>
+
+        <div class="calc-field">
+          <label>⚙ FINAL PROJECT</label>
+          <input type="number" id="final" value="91" onblur="validateField('final')"/>
+        </div>
+
+        <button class="btn-calc" onclick="calculateAverage()">
+          🧪 CALCULATE AVERAGE
+        </button>
+
+      </div>
+
+      <p class="calc-hint">ℹ average = (midterm + final) / 2</p>
+    </section>
+    <footer>
+    <div class="footer-item">📮 2º Bach Tec · programming lab</div>
+    <div class="footer-item">✉ flexlab@techbac.edu</div>
+    <div class="footer-item">📞 +34 910 123 456</div>
+    <div class="footer-item">📍 madrid flex</div>
+  </footer>
+    
+  </form>
+  <script>
+    function addToCart(name, price) {
+      alert(
+        "🛍 Item added to cart!\n" +
+        name + " — $" + price.toFixed(2) + "\n" +
+        "Total for this item: $" + price.toFixed(2)
+      );
+    }
+      function calculateAverage(){
+         var midterm = parseFloat(document.getElementById("midterm")).value;
+      var final   = parseFloat(document.getElementById("final")).value;
+        var average = (midterm+final)/2
+        alert(
+        "📊 Grade average result:\n" +
+        "Midterm: " + midterm + "\n" +
+        "Final project: " + final + "\n" +
+        "────────────────────\n" +
+        " AVERAGE: " + average + " / 100"
+      );
+    }
+
+    
+
+  </script>
+</body>
+</html>
